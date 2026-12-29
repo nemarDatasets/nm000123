@@ -1,0 +1,7 @@
+2.0.0  2026-12-29
+  - Updated dataset to match upstream Zenodo v2.0.0 (DOI: 10.5281/zenodo.25754646).
+  - Removed duplicate sub-7 run-0 (copy of sub-3 run-0) and updated sub-7_ses-0_scans.tsv.
+  - Corrected 1000x EEG amplitude scaling across all 29 BIDS .set recordings and replaced sourcedata/*.fif with Zenodo v2.0.0 files.
+
+1.0.3  2026-08-11
+  - Initial published NEMAR BIDS conversion from Zenodo record 2392979.

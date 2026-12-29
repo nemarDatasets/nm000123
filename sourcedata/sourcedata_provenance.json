@@ -4,196 +4,190 @@
  "moabb_version_used": "1.5.0",
  "source": {
   "host": "zenodo.org",
-  "record": "2392979",
-  "url": "https://zenodo.org/record/2392979",
-  "file_url_pattern": "https://zenodo.org/record/2392979/files/{filename}"
+  "record": "25754646",
+  "doi": "10.5281/zenodo.25754646",
+  "url": "https://zenodo.org/records/25754646",
+  "file_url_pattern": "https://zenodo.org/records/25754646/files/{filename}"
  },
  "license": "CC-BY-4.0",
- "retrieved": "2026-08-11",
+ "retrieved": "2026-12-29",
  "retrieved_by": "moabb.datasets.Kalunga2016.data_path()",
- "n_files": 30,
- "total_bytes": 85994707,
+ "n_files": 29,
+ "total_bytes": 83724031,
  "files": [
   {
    "file": "subject01_run1_raw.fif",
-   "bytes": 2055228,
-   "sha256": "462390c675d80876d2c368a4f2d5a6813818506d530a0b45b018e876137084f3",
+   "bytes": 2055268,
+   "sha256": "5fa7d1379f306d49fa6f5012055f85b3f4ed08123bd38569c492fcd572638d8e",
    "subject": "1"
   },
   {
    "file": "subject01_run2_raw.fif",
-   "bytes": 2815676,
-   "sha256": "9727f0bde4376ec4b93ec8a9380d402eaf2d94a6d9e79776a50b9e6d00a68254",
+   "bytes": 2815716,
+   "sha256": "c2b4c67a114bca0e0568a33b7ae550446458d86383b9c264aaebbb127b65a081",
    "subject": "1"
   },
   {
    "file": "subject02_run1_raw.fif",
-   "bytes": 2584092,
-   "sha256": "937398687e04ac735aa7d1c26d715d3a675fc98a53ce6df4ce1baaa5d2ea831b",
+   "bytes": 2584132,
+   "sha256": "9c713066336feadfadd2a9b9c0b4a15efb2f5ef36500fd60f64c043ed5c38968",
    "subject": "2"
   },
   {
    "file": "subject02_run2_raw.fif",
-   "bytes": 2142796,
-   "sha256": "c6e21fb964a69d5c05d5b140e047166cec0054219b862d94e6cc9a06e88c33fe",
+   "bytes": 2142836,
+   "sha256": "476735c412b90a7c242a7b8880244bd1a3447a58d7b1c9e0690d2b711a33e636",
    "subject": "2"
   },
   {
    "file": "subject03_run1_raw.fif",
-   "bytes": 2271836,
-   "sha256": "86ab7f5e8329c028ff247bb55413c600facec3f7bd6f6544d1bef351f484e9d3",
+   "bytes": 2271876,
+   "sha256": "4cda749083e9dcf6fe90700c2d42f0d34361e425950612c78164c35a12a1d8f4",
    "subject": "3"
   },
   {
    "file": "subject03_run2_raw.fif",
-   "bytes": 2127820,
-   "sha256": "05def819099add6e0a3c1f3ff4d27e6dd3dcf79cfc257d99816f01bff9c16371",
+   "bytes": 2127860,
+   "sha256": "a21ca836a7349a2c1c3ffdbc93340bc604f64e40ac76e631dfe8cc080c2b5d8d",
    "subject": "3"
   },
   {
    "file": "subject04_run1_raw.fif",
-   "bytes": 2293724,
-   "sha256": "0b62acb6716f9f56880391a2b2b58f262e6c80a31719d11f9b0012bfdf164d94",
+   "bytes": 2293764,
+   "sha256": "f471c9f180bd56e1ab2f39bd66c0a5bfecf5c9835d2ed42331d26abb74d987bb",
    "subject": "4"
   },
   {
    "file": "subject04_run2_raw.fif",
-   "bytes": 2058684,
-   "sha256": "cb9013ee0eb75837bdfc5840070130c6e34345b333517243359201eadb8baffc",
+   "bytes": 2058724,
+   "sha256": "a46c296a751fa7208e1ef5460c7b2e2a755ac46bce11207c45cbf6b81d419e54",
    "subject": "4"
   },
   {
    "file": "subject05_run1_raw.fif",
-   "bytes": 2120892,
-   "sha256": "ce682ca6aedb88a61154f7ef0233ba27ccf59d6c87d58d37cd6bd240743a4bfd",
+   "bytes": 2120932,
+   "sha256": "31b2522e80806eb125a9c0007ffcaadfad05d3373b8dace126530780a982c0f7",
    "subject": "5"
   },
   {
    "file": "subject05_run2_raw.fif",
-   "bytes": 2471164,
-   "sha256": "99ca9e3a9026bd2d2fed57c3d4a36780bc44fcefbe047cf183346db3331b1750",
+   "bytes": 2471204,
+   "sha256": "cb65a77bb9eab17c8c8ae046647a0fa87239ab992bcff8611886e95987499ac8",
    "subject": "5"
   },
   {
    "file": "subject06_run1_raw.fif",
-   "bytes": 2713132,
-   "sha256": "b2e66e124b9b796f5e24bed990d28841c7a0ab8149737af82a8ff953318179ec",
+   "bytes": 2713172,
+   "sha256": "4bf19140ce10fe71e66910ae2931a84620c0a48b51501d9eb19fafe985ff369f",
    "subject": "6"
   },
   {
    "file": "subject06_run2_raw.fif",
-   "bytes": 2325996,
-   "sha256": "7022c4ef4650c05e9a04783118dd7e40d9ad022e598a15ae2566298620e6ee8f",
+   "bytes": 2326036,
+   "sha256": "fa6ec90a8cb24be65cac77e20239f007a1803ec0785c0da4637cd76709b0e837",
    "subject": "6"
   },
   {
-   "file": "subject07_run1_raw.fif",
-   "bytes": 2271836,
-   "sha256": "199c5ab96fb6830daf637c67a85abb5bfa9c3fdf2e7c5600d9a0ff9a6483c100",
-   "subject": "7"
-  },
-  {
    "file": "subject07_run2_raw.fif",
-   "bytes": 1989548,
-   "sha256": "21b4d5d08f82494f54451124859fd6a7f0bc2fcd1f3428f6a48c3576864a21db",
+   "bytes": 1989588,
+   "sha256": "e53ba951a619c38be65643b980da2fc64c847a79448c45449381115a69325bf5",
    "subject": "7"
   },
   {
    "file": "subject07_run3_raw.fif",
-   "bytes": 2981596,
-   "sha256": "d8a902974b8c38d2905e1ca6b8ed6befd7d474c3bcc48d383d9a692a69508c22",
+   "bytes": 2981636,
+   "sha256": "0d25469b9a5edb148cfebc64fbf57b94a4bb0e2bcee447e6f9a47678e36a5c59",
    "subject": "7"
   },
   {
    "file": "subject08_run1_raw.fif",
-   "bytes": 2716588,
-   "sha256": "22047d563a3d14458da1d097133e90774bd11a33610bbce5484f3c9520c54e9a",
+   "bytes": 2716628,
+   "sha256": "ede1211f96fcdc47c13240cd2d775c05e065625d33ce6962278869e950d25783",
    "subject": "8"
   },
   {
    "file": "subject08_run2_raw.fif",
-   "bytes": 2737324,
-   "sha256": "7ed774ba1ffb4d532a4661f9ddb925bd7fabff8f4f31f796f0e6f28bcababd78",
+   "bytes": 2737364,
+   "sha256": "828061c71bcb432d641459c205df05117e4dbf264a8c0fd22dc880b60242c74b",
    "subject": "8"
   },
   {
    "file": "subject09_run1_raw.fif",
-   "bytes": 2736172,
-   "sha256": "6702693d029445aa39a0a37adac647ae5ccdff5036ee784e82a6c5b95d3086cb",
+   "bytes": 2736212,
+   "sha256": "2929275cb702221b5776f2c5d02f6e4aad667d378a8d9d7da6b6356b558fbe8e",
    "subject": "9"
   },
   {
    "file": "subject09_run2_raw.fif",
-   "bytes": 2728108,
-   "sha256": "4fbcc52be99886160ced7d32d4add4c92f4abe2c83e934e3cdd9311a3a31d65e",
+   "bytes": 2728148,
+   "sha256": "21d6acaf02b0974f3b259d937d47a74c8ca21d87959a28868bfd8165b41d919f",
    "subject": "9"
   },
   {
    "file": "subject10_run1_raw.fif",
-   "bytes": 3971341,
-   "sha256": "25c96cf5f24e04cf348be8481a847107e7ff178fc896c2a0285236e53a3b125e",
+   "bytes": 3971381,
+   "sha256": "c72b9b522b74752f48736b62945fe3ca16572768677c8467f86c1a8983aea92a",
    "subject": "10"
   },
   {
    "file": "subject10_run2_raw.fif",
-   "bytes": 2723501,
-   "sha256": "46c401efa32d18740bb81ddfebe1d175df3fa8398c0410461c841aea8f0c2f68",
+   "bytes": 2723541,
+   "sha256": "f9bdd40811a550b0ed7204718b4ee1cc70eff0fc2d0731f1dc49efc6ab499177",
    "subject": "10"
   },
   {
    "file": "subject10_run3_raw.fif",
-   "bytes": 2819133,
-   "sha256": "fa9049f0270df97f3caaf10f72145d8f2ad5b04af2e30cceae8c4f5222a472b4",
+   "bytes": 2819173,
+   "sha256": "c92e72a6864830ea536c309b60b105802e8c3db2f99a94773e2a69cee1396c99",
    "subject": "10"
   },
   {
    "file": "subject10_run4_raw.fif",
-   "bytes": 2770749,
-   "sha256": "e9a7ab3c54ab1f23314b8d20214984747ff54842ce29482cdddf1fc3ad491da4",
+   "bytes": 2770789,
+   "sha256": "bac11864f502a669603c3e2e19f9152595f4148d288718d55a3f25da2a6eb535",
    "subject": "10"
   },
   {
    "file": "subject11_run1_raw.fif",
-   "bytes": 2718893,
-   "sha256": "239688db2cde8627edf207a5fb83a39c6891424f1ce5b50ce1220ea94040ffda",
+   "bytes": 2718933,
+   "sha256": "c0ff31f124fbd47e6c81417596e4031a0624da883ebbf01ff2db3553af53d9e9",
    "subject": "11"
   },
   {
    "file": "subject11_run2_raw.fif",
-   "bytes": 2753453,
-   "sha256": "17dbfdf278d9f4ea97496e3e6fd1c43521a21ae0ca9dcc7453a8ee8051730cb9",
+   "bytes": 2753493,
+   "sha256": "15ba55e45d5ec05ea8655956b62e523cd782747bb86122ff5d99b3b6f082825b",
    "subject": "11"
   },
   {
    "file": "subject12_run1_raw.fif",
-   "bytes": 3261581,
-   "sha256": "e864605256819ca15ef57bdd3f0071fc5103952007bb5066bc0bb1f8876a26c8",
+   "bytes": 3261621,
+   "sha256": "bf23a982b13b9c47fbf8f2efdb822b0f5cc66344a24dff6bfbfd30018d25629f",
    "subject": "12"
   },
   {
    "file": "subject12_run2_raw.fif",
-   "bytes": 3328413,
-   "sha256": "29b8edad256d6fa02769c1f4919970c543ffbbb83fac491a2ec15935e274a37a",
+   "bytes": 3328453,
+   "sha256": "72c309fa92b0860363367cbb2cab520fcc4328d2e76e40e713c8f1e168be9dde",
    "subject": "12"
   },
   {
    "file": "subject12_run3_raw.fif",
-   "bytes": 3231629,
-   "sha256": "55d3f197b4aff6c1f96b1f1d7bc54f7eb0d18b89b66dd7b58acaf2ca48489e01",
+   "bytes": 3231669,
+   "sha256": "9239b0998de0091aa05c8a532958fe2f266c21cecbf800edbd0d0d549cbda8d4",
    "subject": "12"
   },
   {
    "file": "subject12_run4_raw.fif",
-   "bytes": 6923277,
-   "sha256": "5f92d56007b4b9c9bc4e20486d39d84c8ef43c0de8e827ee452b4788481296eb",
+   "bytes": 6923317,
+   "sha256": "642f336add15273b9fd2677b8e91bbd7138dff9db357cff61d6196e09b06afab",
    "subject": "12"
   },
   {
    "file": "subject12_run5_raw.fif",
-   "bytes": 5350525,
-   "sha256": "f3272b17761df094a2454faaf9eed3a4c760c3128a49b367e0f5bc5613464e02",
+   "bytes": 5350565,
+   "sha256": "a757268ba9ddaf683105351f2a884b556815b1948cd56dd5a8288072bc622eee",
    "subject": "12"
   }
- ],
- "n_subjects_recorded": 12
+ ]
 }
