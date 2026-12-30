@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Kalunga2016 – SSVEP Exo dataset",
-  "description": "EEG recordings from 12 healthy participants performing a steady-state visually evoked potential (SSVEP) task for an assistive-robotics brain-computer interface. Participants seated in an electric wheelchair focused on LEDs flickering at 13, 17 and 21 Hz, or on a fixation point for a rest class, while 8-channel EEG was recorded at 256 Hz. The data support online, asynchronous SSVEP BCI development using Riemannian geometry.",
-  "methods_description": "Eight EEG channels (Oz, O1, O2, POz, PO3, PO4, PO7, PO8) were recorded with a g.tec MobiLab amplifier at 256 Hz, referenced to the right mastoid. Each session consisted of 32 trials (8 per LED frequency and 8 rest trials). Trials lasted 5 s with 3 s pauses and began with an audio cue. A 20x30 cm panel with 3 groups of 4 LEDs provided the visual stimulation.",
+  "description": "This dataset contains 8-channel EEG recordings from 12 healthy participants performing an SSVEP-based brain-computer interface task for controlling an exoskeleton-equipped wheelchair. Participants focused on LEDs flickering at 13, 17 and 21 Hz, or on a fixation point for a rest class, giving four classes. It supports the evaluation of online, asynchronous SSVEP classification using Riemannian geometry and is distributed as a BIDS-formatted derivative via MOABB.",
+  "methods_description": "EEG was recorded with a g.tec MobiLab amplifier at 256 Hz from 8 occipital and parieto-occipital electrodes (Oz, O1, O2, POz, PO3, PO4, PO7, PO8), referenced to the right mastoid. Participants sat in an electric wheelchair and followed auditory cues to focus on one of three LED groups or on a fixation point. Each trial lasted 5 s with a 3 s pause, and each session had 32 trials (8 per class). There were 2 to 5 sessions per participant, recorded on different days.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,6 +38,15 @@
     },
     {
       "term": "assistive robotics"
+    },
+    {
+      "term": "Steady State Visually Evoked Potentials"
+    },
+    {
+      "term": "Online"
+    },
+    {
+      "term": "Asynchronous"
     }
   ],
   "related_identifiers": [
@@ -65,6 +74,11 @@
       "identifier": "https://nemar.org/dataset/nm000123",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.25754646",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,7 +87,7 @@
     "eeg"
   ],
   "sizes": [
-    "160 MB (62 files)"
+    "311 MB (120 files)"
   ],
   "formats": [
     ".fif",
@@ -82,8 +96,7 @@
     ".md",
     ".set",
     ".tsv",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "64c0e70a16a9d5849737b7cbcb41626dded85f46f1d504c69362c516278065d7"
+  "source_hash": "21d19c4daa5a49828d24729711c659259b22860ba792911741e80086cb24bdf5"
 }
